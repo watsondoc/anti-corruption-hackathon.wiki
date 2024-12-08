@@ -1,6 +1,8 @@
 ### Slack channel and Canvas: https://akvelon.slack.com/canvas/C082L87QYVD
 
-### Please find the detailed description of the project and examples of Risk Indicators here: https://shorturl.at/6QS98
+### Project description is here: https://shorturl.at/6QS98
+
+### Formulas and algorithms for Risk Indicators are here: https://shorturl.at/ZhOgD
 
 ### Trello: https://trello.com/b/9oxN10wB/yerevan-hackathon-2024
 
